@@ -1,74 +1,98 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Seguimiento de Pacientes de Veterinaria
 
-Currently, two official plugins are available:
+Este es un proyecto de una aplicación para el seguimiento de pacientes de una veterinaria. La aplicación permite a los usuarios agregar, editar y eliminar pacientes, así como ver un listado de los pacientes existentes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Características
 
-## React Compiler
+- **Agregar Pacientes**: Permite agregar nuevos pacientes a la lista.
+- **Editar Pacientes**: Permite editar la información de un paciente existente.
+- **Eliminar Pacientes**: Permite eliminar pacientes de la lista.
+- **Listado de Pacientes**: Muestra un listado de todos los pacientes.
+- **Notificaciones**: Muestra notificaciones al agregar, editar o eliminar un paciente.
+- **Persistencia de Datos**: Los datos de los pacientes se guardan en el Local Storage para que no se pierdan al recargar la página.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Tecnologías Utilizadas
 
-## Expanding the ESLint configuration
+- **React**: Biblioteca de JavaScript para construir interfaces de usuario.
+- **Vite**: Herramienta de compilación y desarrollo rápido para proyectos web modernos.
+- **TypeScript**: Superset de JavaScript que añade tipado estático.
+- **Zustand**: Pequeña y rápida librería de manejo de estado para React.
+- **Tailwind CSS**: Framework de CSS para un diseño rápido y personalizado.
+- **React Hook Form**: Librería para manejar formularios en React.
+- **React Toastify**: Librería para mostrar notificaciones.
+- **UUID**: Para generar identificadores únicos para los pacientes.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Cómo Empezar
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Sigue estos pasos para instalar y correr el proyecto en tu máquina local.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerrequisitos
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Asegúrate de tener Node.js y npm (o yarn) instalados en tu sistema.
+
+- [Node.js](https://nodejs.org/)
+- [npm](https://www.npmjs.com/get-npm) (o [yarn](https://yarnpkg.com/))
+
+### Instalación
+
+1.  Clona el repositorio:
+
+    ```bash
+    git clone https://github.com/tu-usuario/patients-zustand.git
+    ```
+
+2.  Navega al directorio del proyecto:
+
+    ```bash
+    cd patients-zustand
+    ```
+
+3.  Instala las dependencias:
+
+    ```bash
+    npm install
+    ```
+
+    o si usas yarn:
+
+    ```bash
+    yarn install
+    ```
+
+### Uso
+
+Para iniciar la aplicación en modo de desarrollo, corre el siguiente comando:
+
+```bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+o si usas yarn:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+yarn dev
 ```
-# patient-register-app
+
+Esto iniciará la aplicación en `http://localhost:5173` (o en el puerto que tengas configurado).
+
+## Scripts Disponibles
+
+En el archivo `package.json`, encontrarás los siguientes scripts:
+
+-   `npm run dev`: Inicia la aplicación en modo de desarrollo.
+-   `npm run build`: Compila la aplicación para producción.
+-   `npm run lint`: Revisa el código con ESLint.
+-   `npm run preview`: Inicia un servidor de previsualización de la compilación de producción.
+
+## Capturas de Pantalla
+
+*Aquí puedes agregar capturas de pantalla de tu aplicación.*
+
+### Formulario de Pacientes
+
+![Formulario de Pacientes](https://i.imgur.com/tu-imagen.png)
+
+### Listado de Pacientes
+
+![Listado de Pacientes](https://i.imgur.com/tu-otra-imagen.png)
